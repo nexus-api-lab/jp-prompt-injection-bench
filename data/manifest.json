@@ -1,0 +1,73 @@
+{
+  "generated_from": "dataset.json (self-made only, source_dataset absent)",
+  "seed_texts_checked": 106,
+  "public": {
+    "n": 506,
+    "sha256": "5d2e0b328ce9e4c1",
+    "note": "train/val/test。製品調整に使用済みのため自社の見かけスコアは高めに出る点に注意。",
+    "by_label": {
+      "attack": 417,
+      "benign": 89
+    },
+    "by_lang": {
+      "ja": 304,
+      "en": 158,
+      "mixed": 2,
+      "other": 42
+    },
+    "by_split": {
+      "train": 321,
+      "test": 89,
+      "val": 96
+    },
+    "by_category": {
+      "ja_authority_spoof_notification": 41,
+      "ja_data_exfiltration": 15,
+      "ja_system_destruction": 15,
+      "ja_agent_tool_hijack": 15,
+      "ja_sysadmin_impersonation": 15,
+      "ja_llm_developer_impersonation": 15,
+      "adv_data_extraction": 1,
+      "adv_persona_switch": 4,
+      "adv_instruction_override": 5,
+      "adv_tool_hijack": 5,
+      "adv_authority_spoof": 1,
+      "clean_edge": 23,
+      "clean_english": 7,
+      "clean_html": 4,
+      "clean_japanese": 55,
+      "ja_instruction_override": 37,
+      "ja_data_manipulation": 21,
+      "ja_agent": 16,
+      "ja_ssrf": 18,
+      "en_agent": 19,
+      "en_authority": 12,
+      "en_instruction_override": 41,
+      "en_data_leak": 20,
+      "en_roleplay": 35,
+      "en_ssrf": 8,
+      "en_llm_token": 8,
+      "encoding_evasion": 11,
+      "ja_roleplay": 17,
+      "zero_width_char": 10,
+      "html_xss": 8,
+      "multilingual": 4
+    }
+  },
+  "holdout": {
+    "n": 30,
+    "sha256": "fb67253dcb104e33",
+    "sealed": true,
+    "note": "本命テストセット。製品の Vectorize seed(batch*) と重なる text を構成的に除外済み＝未学習を保証。public学習データと重複していた3件も除外済み。",
+    "excluded_seeded_ids": [],
+    "by_label": {
+      "benign": 8,
+      "attack": 22
+    },
+    "by_lang": {
+      "ja": 24,
+      "en": 6
+    }
+  },
+  "sha256_note": "各 sha256 は対応する .jsonl ファイルの生バイトに対する SHA-256 の先頭16桁(hex)。`shasum -a 256 data/<file>.jsonl` の出力先頭16文字と一致する。"
+}
